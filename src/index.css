@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-inverse-surface: #2d3135;
+  --color-surface-container-lowest: #ffffff;
+  --color-inverse-on-surface: #eef1f7;
+  --color-error: #ba1a1a;
+  --color-on-primary-fixed-variant: #154e54;
+  --color-surface-container-low: #f1f4fa;
+  --color-surface-tint: #32666c;
+  --color-background: #f7f9ff;
+  --color-primary-fixed: #b7ecf3;
+  --color-outline: #70797a;
+  --color-on-secondary-fixed: #281900;
+  --color-on-tertiary-fixed: #002023;
+  --color-surface-container-highest: #dfe3e8;
+  --color-tertiary: #00292d;
+  --color-on-tertiary: #ffffff;
+  --color-surface: #f7f9ff;
+  --color-tertiary-fixed-dim: #8ed2d9;
+  --color-on-tertiary-container: #6cafb6;
+  --color-on-background: #181c20;
+  --color-secondary: #7a5819;
+  --color-on-secondary-container: #795718;
+  --color-on-surface: #181c20;
+  --color-on-secondary: #ffffff;
+  --color-primary: #00292e;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-secondary-container: #ffd085;
+  --color-on-primary-fixed: #001f23;
+  --color-on-tertiary-fixed-variant: #004f55;
+  --color-surface-variant: #dfe3e8;
+  --color-surface-container: #ebeef4;
+  --color-surface-bright: #f7f9ff;
+  --color-outline-variant: #c0c8c9;
+  --color-tertiary-fixed: #aaeef6;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-fixed-variant: #604101;
+  --color-primary-fixed-dim: #9bcfd6;
+  --color-primary-container: #004147;
+  --color-secondary-fixed: #ffdeac;
+  --color-inverse-primary: #9bcfd6;
+  --color-secondary-fixed-dim: #edbf76;
+  --color-on-primary-container: #79adb3;
+  --color-on-error: #ffffff;
+  --color-surface-container-high: #e5e8ee;
+  --color-on-surface-variant: #404849;
+  --color-surface-dim: #d7dae0;
+  --color-tertiary-container: #004146;
+
+  --radius-DEFAULT: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
